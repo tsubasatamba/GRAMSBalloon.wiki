@@ -9,10 +9,11 @@ https://github.com/odakahirokazu/ANLNext
 git clone https://github.com/tsubasatamba/GRAMSBalloon.git
 
 3. Compile
-cd <path>/GramsBalloon
-mkdir build
-cmake ..
-make install
+
+    cd <path>/GramsBalloon
+    mkdir build
+    cmake ..
+    make install
 
 If you use mac,
 cd <path>/GramsBalloon
