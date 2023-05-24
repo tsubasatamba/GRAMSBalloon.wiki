@@ -5,10 +5,13 @@ Installation
 1. Install ANLNext
 https://github.com/odakahirokazu/ANLNext
 
-2. git clone
+2. Install hsquicklook
+https://github.com/odakahirokazu/HSQuickLook
+
+3. git clone
 git clone https://github.com/tsubasatamba/GRAMSBalloon.git
 
-3. Compile
+4. Compile and installation
 
 ```
 cd <path>/GramsBalloon
