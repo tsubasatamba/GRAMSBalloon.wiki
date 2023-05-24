@@ -17,8 +17,10 @@ cmake ..
 make install
 ```
 
-If you use mac,
+If you use Mac,
+```
 cd <path>/GramsBalloon
 mkdir build
 cmake .. -DGB_MAC=ON
 make install
+```
