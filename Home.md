@@ -14,7 +14,7 @@ git clone https://github.com/tsubasatamba/GRAMSBalloon.git
 4. Compile and installation
 
 ```
-cd <path>/GramsBalloon
+cd <path>/GramsBalloon/onboard
 mkdir build
 cmake ..
 make install
